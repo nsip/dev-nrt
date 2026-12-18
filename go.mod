@@ -21,6 +21,7 @@ require (
 	golang.org/x/sync v0.20.0
 	gopkg.in/cheggaaa/pb.v1 v1.0.28
 	gopkg.in/fatih/set.v0 v0.2.1
+	github.com/klauspost/compress v1.20.2
 )
 
 require (
@@ -40,7 +41,6 @@ require (
 	github.com/gookit/color v1.5.4 // indirect
 	github.com/gosuri/uilive v0.0.4 // indirect
 	github.com/h2non/filetype v1.1.3 // indirect
-	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/mattn/go-colorable v0.1.8 // indirect
 	github.com/mattn/go-isatty v0.0.19 // indirect
 	github.com/mattn/go-runewidth v0.0.15 // indirect
